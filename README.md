@@ -60,7 +60,7 @@
 
 <!-- BING-START -->
 <p align="center"><a href="https://www.bing.com"><img src="bing/bing-wallpaper.jpg" alt="Bing Wallpaper of the Day" width="100%" /></a></p>
-<p align="center"><sub>📷 <b>Skimming the sea</b> · 2026-11-29 · Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)</sub></p>
+<p align="center"><sub>📷 <b>Skye&#x27;s sliding landscape</b> · 2026-11-30 · The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)</sub></p>
 <!-- BING-END -->
 
 <p align="center"><sub>Updated daily by GitHub Actions · Image © Microsoft Bing / respective photographers</sub></p>
