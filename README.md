@@ -60,7 +60,7 @@
 
 <!-- BING-START -->
 <p align="center"><a href="https://www.bing.com"><img src="bing/bing-wallpaper.jpg" alt="Bing Wallpaper of the Day" width="100%" /></a></p>
-<p align="center"><sub>📷 <b>Home of the emperors</b> · 2026-12-01 · Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)</sub></p>
+<p align="center"><sub>📷 <b>Dawn over Valletta</b> · 2026-12-02 · The historic city of Valletta, Malta (© RudyBalasko/Getty Images)</sub></p>
 <!-- BING-END -->
 
 <p align="center"><sub>Updated daily by GitHub Actions · Image © Microsoft Bing / respective photographers</sub></p>
