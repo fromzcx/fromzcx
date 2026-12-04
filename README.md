@@ -60,7 +60,7 @@
 
 <!-- BING-START -->
 <p align="center"><a href="https://www.bing.com"><img src="bing/bing-wallpaper.jpg" alt="Bing Wallpaper of the Day" width="100%" /></a></p>
-<p align="center"><sub>📷 <b>Rooted in history</b> · 2026-12-03 · Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)</sub></p>
+<p align="center"><sub>📷 <b>A lasting spot in the wild</b> · 2026-12-04 · Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)</sub></p>
 <!-- BING-END -->
 
 <p align="center"><sub>Updated daily by GitHub Actions · Image © Microsoft Bing / respective photographers</sub></p>
