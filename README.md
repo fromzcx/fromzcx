@@ -60,7 +60,7 @@
 
 <!-- BING-START -->
 <p align="center"><a href="https://www.bing.com"><img src="bing/bing-wallpaper.jpg" alt="Bing Wallpaper of the Day" width="100%" /></a></p>
-<p align="center"><sub>📷 <b>A lasting spot in the wild</b> · 2026-12-04 · Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)</sub></p>
+<p align="center"><sub>📷 <b>Life along the water&#x27;s edge</b> · 2026-12-05 · Bowman&#x27;s Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)</sub></p>
 <!-- BING-END -->
 
 <p align="center"><sub>Updated daily by GitHub Actions · Image © Microsoft Bing / respective photographers</sub></p>
