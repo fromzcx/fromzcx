@@ -60,7 +60,7 @@
 
 <!-- BING-START -->
 <p align="center"><a href="https://www.bing.com"><img src="bing/bing-wallpaper.jpg" alt="Bing Wallpaper of the Day" width="100%" /></a></p>
-<p align="center"><sub>📷 <b>The golden glow of history</b> · 2026-12-09 · Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)</sub></p>
+<p align="center"><sub>📷 <b>Breath of the wild</b> · 2026-12-10 · Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)</sub></p>
 <!-- BING-END -->
 
 <p align="center"><sub>Updated daily by GitHub Actions · Image © Microsoft Bing / respective photographers</sub></p>
