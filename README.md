@@ -60,7 +60,7 @@
 
 <!-- BING-START -->
 <p align="center"><a href="https://www.bing.com"><img src="bing/bing-wallpaper.jpg" alt="Bing Wallpaper of the Day" width="100%" /></a></p>
-<p align="center"><sub>📷 <b>Breath of the wild</b> · 2026-12-10 · Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)</sub></p>
+<p align="center"><sub>📷 <b>Celebrating nature&#x27;s giants</b> · 2026-12-11 · Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)</sub></p>
 <!-- BING-END -->
 
 <p align="center"><sub>Updated daily by GitHub Actions · Image © Microsoft Bing / respective photographers</sub></p>
