@@ -60,7 +60,7 @@
 
 <!-- BING-START -->
 <p align="center"><a href="https://www.bing.com"><img src="bing/bing-wallpaper.jpg" alt="Bing Wallpaper of the Day" width="100%" /></a></p>
-<p align="center"><sub>📷 <b>Hailing a holiday favorite</b> · 2026-12-12 · Poinsettia plant (© egiadone/Getty Images)</sub></p>
+<p align="center"><sub>📷 <b>Small but sturdy</b> · 2026-12-13 · Icelandic horses at sunset (© Jude Limage/Getty Images)</sub></p>
 <!-- BING-END -->
 
 <p align="center"><sub>Updated daily by GitHub Actions · Image © Microsoft Bing / respective photographers</sub></p>
