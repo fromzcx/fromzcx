@@ -60,7 +60,7 @@
 
 <!-- BING-START -->
 <p align="center"><a href="https://www.bing.com"><img src="bing/bing-wallpaper.jpg" alt="Bing Wallpaper of the Day" width="100%" /></a></p>
-<p align="center"><sub>📷 <b>Birdwatchers assemble!</b> · 2026-12-14 · Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)</sub></p>
+<p align="center"><sub>📷 <b>Aglow in the Black Forest</b> · 2026-12-15 · Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)</sub></p>
 <!-- BING-END -->
 
 <p align="center"><sub>Updated daily by GitHub Actions · Image © Microsoft Bing / respective photographers</sub></p>
