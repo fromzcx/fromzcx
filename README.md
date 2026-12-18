@@ -60,7 +60,7 @@
 
 <!-- BING-START -->
 <p align="center"><a href="https://www.bing.com"><img src="bing/bing-wallpaper.jpg" alt="Bing Wallpaper of the Day" width="100%" /></a></p>
-<p align="center"><sub>📷 <b>Taking the scenic route</b> · 2026-12-17 · First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)</sub></p>
+<p align="center"><sub>📷 <b>The glow of inspiration</b> · 2026-12-18 · Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)</sub></p>
 <!-- BING-END -->
 
 <p align="center"><sub>Updated daily by GitHub Actions · Image © Microsoft Bing / respective photographers</sub></p>
