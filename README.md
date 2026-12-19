@@ -60,7 +60,7 @@
 
 <!-- BING-START -->
 <p align="center"><a href="https://www.bing.com"><img src="bing/bing-wallpaper.jpg" alt="Bing Wallpaper of the Day" width="100%" /></a></p>
-<p align="center"><sub>📷 <b>The glow of inspiration</b> · 2026-12-18 · Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)</sub></p>
+<p align="center"><sub>📷 <b>A black and white winter</b> · 2026-12-19 · Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)</sub></p>
 <!-- BING-END -->
 
 <p align="center"><sub>Updated daily by GitHub Actions · Image © Microsoft Bing / respective photographers</sub></p>
