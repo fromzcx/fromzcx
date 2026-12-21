@@ -60,7 +60,7 @@
 
 <!-- BING-START -->
 <p align="center"><a href="https://www.bing.com"><img src="bing/bing-wallpaper.jpg" alt="Bing Wallpaper of the Day" width="100%" /></a></p>
-<p align="center"><sub>📷 <b>Warming up the polar night</b> · 2026-12-20 · Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)</sub></p>
+<p align="center"><sub>📷 <b>Golden light on the longest night</b> · 2026-12-21 · The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)</sub></p>
 <!-- BING-END -->
 
 <p align="center"><sub>Updated daily by GitHub Actions · Image © Microsoft Bing / respective photographers</sub></p>
