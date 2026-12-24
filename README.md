@@ -60,7 +60,7 @@
 
 <!-- BING-START -->
 <p align="center"><a href="https://www.bing.com"><img src="bing/bing-wallpaper.jpg" alt="Bing Wallpaper of the Day" width="100%" /></a></p>
-<p align="center"><sub>📷 <b>Wrapped in lights</b> · 2026-12-23 · The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)</sub></p>
+<p align="center"><sub>📷 <b>&#x27;Twas the night before Christmas</b> · 2026-12-24 · Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)</sub></p>
 <!-- BING-END -->
 
 <p align="center"><sub>Updated daily by GitHub Actions · Image © Microsoft Bing / respective photographers</sub></p>
