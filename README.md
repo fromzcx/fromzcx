@@ -60,7 +60,7 @@
 
 <!-- BING-START -->
 <p align="center"><a href="https://www.bing.com"><img src="bing/bing-wallpaper.jpg" alt="Bing Wallpaper of the Day" width="100%" /></a></p>
-<p align="center"><sub>📷 <b>Happy holidays!</b> · 2026-12-25 · Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)</sub></p>
+<p align="center"><sub>📷 <b>A breath of fresh air</b> · 2026-12-26 · Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)</sub></p>
 <!-- BING-END -->
 
 <p align="center"><sub>Updated daily by GitHub Actions · Image © Microsoft Bing / respective photographers</sub></p>
