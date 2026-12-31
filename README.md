@@ -60,7 +60,7 @@
 
 <!-- BING-START -->
 <p align="center"><a href="https://www.bing.com"><img src="bing/bing-wallpaper.jpg" alt="Bing Wallpaper of the Day" width="100%" /></a></p>
-<p align="center"><sub>📷 <b>A fortress in the sky</b> · 2026-12-30 · Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)</sub></p>
+<p align="center"><sub>📷 <b>Goodbye 2026!</b> · 2026-12-31 · Big Ben at midnight on New Year&#x27;s Eve, London, England (© oversnap/Getty Images)</sub></p>
 <!-- BING-END -->
 
 <p align="center"><sub>Updated daily by GitHub Actions · Image © Microsoft Bing / respective photographers</sub></p>
