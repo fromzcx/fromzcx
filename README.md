@@ -60,7 +60,7 @@
 
 <!-- BING-START -->
 <p align="center"><a href="https://www.bing.com"><img src="bing/bing-wallpaper.jpg" alt="Bing Wallpaper of the Day" width="100%" /></a></p>
-<p align="center"><sub>📷 <b>Goodbye 2026!</b> · 2026-12-31 · Big Ben at midnight on New Year&#x27;s Eve, London, England (© oversnap/Getty Images)</sub></p>
+<p align="center"><sub>📷 <b>New Year naps</b> · 2027-01-01 · Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)</sub></p>
 <!-- BING-END -->
 
 <p align="center"><sub>Updated daily by GitHub Actions · Image © Microsoft Bing / respective photographers</sub></p>
